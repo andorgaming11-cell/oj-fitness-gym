@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OJ FITNESS GYM</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <h1>OJ FITNESS GYM</h1>
+    
+    <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#contact">Contact</a>
+    <a href="#membership">Membership</a>
+    <a href="#bmi">BMI Calculator</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#why-us">Why Choose Us</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#timings">Gym Timings</a>
+    <a href="#faq">FAQ</a>
+</nav>
+<section id="home">
+    <h2>Transform Your Body, Transform Your Life</h2>
+    <img src="gym.jpg" alt="FitZone Gym">
+
+    
+    <p>Welcome to FitZone Gym</p>
+
+    <button onclick="document.getElementById('membership').scrollIntoView({behavior:'smooth'})">
+    Join Now
+</button>
+    </section>
+    <section id="why-us">
+    <h2>Why Choose FitZone Gym?</h2>
+
+    <div class="service-box">
+        <h3>Modern Equipment</h3>
+        <p>We provide modern gym equipment for better workouts.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Expert Trainers</h3>
+        <p>Our professional trainers help you achieve your fitness goals.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Affordable Plans</h3>
+        <p>We offer affordable membership plans for everyone.</p>
+    </div>
+</section>
+<section id="reviews">
+    
+    <h2>Customer Reviews</h2>
+
+    <div class="service-box">
+        <h3>Rahul</h3>
+        <p>⭐⭐⭐⭐⭐</p>
+        <p>Great gym with excellent trainers!</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Amit</h3>
+        <p>⭐⭐⭐⭐⭐</p>
+        <p>Best equipment and friendly staff.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Priya</h3>
+        <p>⭐⭐⭐⭐⭐</p>
+        <p>I love working out at FitZone Gym!</p>
+    </div>
+</section>
+<section id="timings">
+    <h2>Gym Opening Hours</h2>
+
+    <div class="service-box">
+        <h3>Monday - Saturday</h3>
+        <p>5:00 AM - 10:00 PM</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Sunday</h3>
+        <p>7:00 AM - 12:00 PM</p>
+    </div>
+</section>
+
+  <section id="about">
+    <h2>About FitZone Gym</h2>
+    <p>FitZone Gym is the best place to build your strength and improve your fitness.</p>
+    <p>We provide modern equipment and professional trainers.</p>
+</section>  
+<section id="services">
+
+    <h2>Our Services</h2>
+   
+
+    <div class="service-box">
+        <h3>Weight Training</h3>
+        <p>Build your strength and muscles.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Cardio Training</h3>
+        <p>Improve your stamina and fitness.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Personal Training</h3>
+        <p>Get guidance from professional trainers.</p>
+    </div>
+
+</section>
+<section id="trainers">
+
+    <h2>Our Trainers</h2>
+
+    <div class="trainer-box">
+        <img src="trainer1.jpg" alt="Rahul Sharma">
+        <h3>Rahul Sharma</h3>
+        <p>Weight Training Expert</p>
+    </div>
+
+    <div class="trainer-box">
+        <img src="trainer2.jpg" alt="Amit Verma">
+        <h3>Amit Verma</h3>
+        <p>Cardio Training Expert</p>
+    </div>
+
+    <div class="trainer-box">
+        <img src="trainer3.jpg" alt="Priya Singh">
+        <h3>Priya Singh</h3>
+        <p>Fitness Trainer</p>
+    </div>
+
+</section> 
+<section id="gallery">
+
+    <h2>Our Gym Gallery</h2>
+
+    <div class="gallery-box">
+        <img src="gym1.jpg" alt="Gym Training">
+        <img src="gym2.jpg" alt="Weight Training">
+        <img src="gym3.jpg" alt="Fitness Training">
+    </div>
+
+</section>
+<section id="bmi">
+
+    <h2>BMI Calculator</h2>
+
+    <input type="number" id="weight" placeholder="Weight (kg)">
+
+    <input type="number" id="height" placeholder="Height (cm)">
+
+    <button onclick="calculateBMI()">Calculate BMI</button>
+
+    <h3 id="result"></h3>
+
+</section>
+   
+<section id="membership">
+
+    <h2>Membership Plans</h2>
+
+    <div class="plan-box">
+        <h3>Basic Plan</h3>
+        <h4>₹999 / Month</h4>
+        <p>Gym Access</p>
+        <p>Basic Equipment</p>
+        <button onclick="openJoinForm('Basic Plan')">
+    Join Now
+</button> 
+    </div>
+
+    <div class="plan-box">
+        <span class="popular-tag">MOST POPULAR</span>
+        <h3>Premium Plan</h3>
+        <h4>₹1999 / Month</h4>
+        <p>Full Gym Access</p>
+        <p>Personal Trainer</p>
+        <button onclick="openJoinForm('Premium Plan')">
+    Join Now
+</button>
+</div>
+</section>
+
+
+<section id="contact">
+
+    <h2>Contact Us</h2>
+<p>Phone: <a href="tel:9876543210">9876543210</a></p>
+
+<p>Email: <a href="mailto:fitzonegym@gmail.com">fitzonegym@gmail.com</a></p>
+    
+
+    <p>Address: New Delhi, India</p>
+    <form onsubmit="return submitForm(event)">
+
+    <input type="text" placeholder="Enter Your Name" required>
+
+    <input type="email" placeholder="Enter Your Email" required>
+
+    <input type="tel" placeholder="Enter Phone Number" required>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+</section>
+
+<section id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-list">
+
+        <details>
+            <summary>What are your gym timings?</summary>
+            <p>Monday to Saturday: 5 AM to 10 PM.</p>
+        </details>
+
+        <details>
+            <summary>Do you provide personal trainers?</summary>
+            <p>Yes, we have professional fitness trainers.</p>
+        </details>
+
+        <details>
+            <summary>Can beginners join?</summary>
+            <p>Yes, beginners are welcome at FitZone Gym.</p>
+        </details>
+
+    </div>
+
+    <a href="#home" class="back-to-top">↑ Back to Top</a>
+</section>
+<section id="join-form" style="display:none;">
+
+    <h2>Gym Membership Registration</h2>
+
+    <h3 id="selected-plan"></h3>
+
+    <form id="membershipForm" onsubmit="return registerMember(event)">
+
+        <input type="text" id="memberName"
+        placeholder="Enter Full Name" required>
+
+        <input type="email" id="memberEmail"
+        placeholder="Enter Email Address" required>
+
+        <input type="tel" id="memberPhone"
+        placeholder="Enter Phone Number" required>
+
+        <input type="number" id="memberAge"
+        placeholder="Enter Your Age" min="16" required>
+
+        <button type="submit">Submit Registration</button>
+
+    </form>
+
+</section>
+
+<section id="payment-options" style="display:none;">
+
+    <h2>Complete Your Membership</h2>
+
+    <h3 id="payment-plan"></h3>
+    <h3 id="payment-amount"></h3>
+
+    <p>This is a Demo Payment. No real money will be charged.</p>
+
+    <button onclick="completeDemoPayment()">
+        Pay Now (Demo)
+    </button>
+
+    <hr>
+
+    <h3>Join With Free Code</h3>
+
+    <input type="text" id="freeJoinCode"
+    placeholder="Enter Free Joining Code">
+
+    <button onclick="applyFreeCode()">
+        Unlock Free Membership
+    </button>
+
+    <p id="code-message"></p>
+
+
+</section>
+
+<section id="join-success" style="display:none;">
+
+    <h2>Registration Successful!</h2>
+
+    <p id="member-message"></p>
+
+    <button id="upgrade-button" onclick="upgradeToPremium()">
+        Upgrade to Premium
+    </button>
+   <div id="member-guide">
+
+    <h2>Your Fitness Guide</h2>
+
+    <div class="guide-box">
+     <div class="guide-box">
+
+    <h3>🥗 Your 30 Days Diet Plan</h3>
+
+    <h4>Week 1</h4>
+    <p>Day 1: Oats, Dal Rice, Fruits, Roti and Vegetables.</p>
+    <p>Day 2: Poha, Roti and Paneer, Nuts, Dal and Rice.</p>
+    <p>Day 3: Eggs or Sprouts, Dal Khichdi, Banana, Roti and Sabzi.</p>
+    <p>Day 4: Milk and Fruits, Rice and Rajma, Roasted Chana, Roti and Dal.</p>
+    <p>Day 5: Vegetable Upma, Roti and Dal, Apple, Paneer and Vegetables.</p>
+    <p>Day 6: Oats, Rice and Chole, Nuts, Roti and Sabzi.</p>
+    <p>Day 7: Poha, Dal and Rice, Seasonal Fruits, Light Dinner.</p>
+
+    <h4>Week 2</h4>
+    <p>Day 8: Oats, Roti and Dal, Banana, Vegetable Khichdi.</p>
+    <p>Day 9: Sprouts, Rice and Rajma, Nuts, Roti and Paneer.</p>
+    <p>Day 10: Poha, Dal and Rice, Apple, Roti and Vegetables.</p>
+    <p>Day 11: Eggs or Paneer, Roti and Chole, Fruits, Dal Khichdi.</p>
+    <p>Day 12: Upma, Rice and Dal, Roasted Chana, Roti and Sabzi.</p>
+    <p>Day 13: Oats, Roti and Paneer, Banana, Rice and Dal.</p>
+    <p>Day 14: Sprouts, Vegetable Khichdi, Fruits, Light Dinner.</p>
+
+    <h4>Week 3</h4>
+    <p>Day 15: Poha, Dal and Rice, Nuts, Roti and Vegetables.</p>
+    <p>Day 16: Oats, Rajma Rice, Apple, Paneer and Roti.</p>
+    <p>Day 17: Eggs or Sprouts, Dal Khichdi, Banana, Vegetable Roti.</p>
+    <p>Day 18: Upma, Chole and Roti, Fruits, Dal and Rice.</p>
+    <p>Day 19: Milk and Oats, Rice and Dal, Nuts, Paneer and Sabzi.</p>
+    <p>Day 20: Poha, Rajma Rice, Seasonal Fruits, Roti and Dal.</p>
+    <p>Day 21: Sprouts, Vegetable Khichdi, Buttermilk, Light Dinner.</p>
+
+    <h4>Week 4</h4>
+    <p>Day 22: Oats, Roti and Dal, Banana, Paneer and Vegetables.</p>
+    <p>Day 23: Poha, Rice and Chole, Apple, Roti and Dal.</p>
+    <p>Day 24: Eggs or Sprouts, Rajma Rice, Nuts, Vegetable Khichdi.</p>
+    <p>Day 25: Upma, Roti and Paneer, Fruits, Dal and Rice.</p>
+    <p>Day 26: Oats, Chole Rice, Roasted Chana, Roti and Sabzi.</p>
+    <p>Day 27: Sprouts, Dal and Rice, Banana, Paneer and Vegetables.</p>
+    <p>Day 28: Poha, Vegetable Khichdi, Fruits, Light Dinner.</p>
+
+    <h4>Last Two Days</h4>
+    <p>Day 29: Oats, Roti and Dal, Apple, Rice and Vegetables.</p>
+    <p>Day 30: Sprouts, Rajma Rice, Fruits, Roti and Paneer.</p>
+
+    <p><strong>Tip:</strong> Drink enough water and include a variety of balanced foods. Adjust portions to individual needs.</p>
+
+</div>   
+        
+<div class="guide-box">
+    <h3>🏋️ Your 30 Days Workout Plan</h3>
+
+    <h4>Week 1</h4>
+    <p>Day 1: Full Body - Light Exercises</p>
+    <p>Day 2: Walking and Basic Core</p>
+    <p>Day 3: Chest and Arms</p>
+    <p>Day 4: Rest and Stretching</p>
+    <p>Day 5: Legs and Glutes</p>
+    <p>Day 6: Light Cardio and Mobility</p>
+    <p>Day 7: Complete Rest</p>
+
+    <h4>Week 2</h4>
+    <p>Day 8: Full Body Workout</p>
+    <p>Day 9: Back and Biceps</p>
+    <p>Day 10: Walking and Core</p>
+    <p>Day 11: Legs and Squats</p>
+    <p>Day 12: Rest and Stretching</p>
+    <p>Day 13: Chest and Triceps</p>
+    <p>Day 14: Complete Rest</p>
+
+    <h4>Week 3</h4>
+    <p>Day 15: Full Body Workout</p>
+    <p>Day 16: Cardio and Core</p>
+    <p>Day 17: Back and Shoulders</p>
+    <p>Day 18: Rest and Recovery</p>
+    <p>Day 19: Legs and Glutes</p>
+    <p>Day 20: Light Cardio</p>
+    <p>Day 21: Complete Rest</p>
+
+    <h4>Week 4</h4>
+    <p>Day 22: Full Body Workout</p>
+    <p>Day 23: Chest and Arms</p>
+    <p>Day 24: Walking and Core</p>
+    <p>Day 25: Legs and Squats</p>
+    <p>Day 26: Rest and Stretching</p>
+    <p>Day 27: Back and Shoulders</p>
+    <p>Day 28: Light Cardio</p>
+
+    <h4>Last Two Days</h4>
+    <p>Day 29: Light Full Body Workout</p>
+    <p>Day 30: Recovery and Fitness Progress Check</p>
+
+    <p><strong>Tip:</strong> Warm up before exercise, use comfortable weights and rest when needed.</p>
+</div>
+</div> 
+
+</section>
+<section id="admin">
+    <h2>Admin Dashboard</h2>
+
+    <h3>Registered Members</h3>
+    <input
+    type="text"
+    id="memberSearch"
+    placeholder="Search by Name, Email or Member ID"
+    oninput="viewMembers()"
+>
+    <p id="member-count">Total Members: 0</p>
+
+    <button onclick="viewMembers()">
+        View All Members
+    </button>
+
+    <div id="member-list"></div>
+</section>
+<footer>
+    <p>© 2026 FitZone Gym. All Rights Reserved.</p>
+    <p>Stay Strong | Stay Healthy</p>
+    <div class="social-links">
+    <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+    <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+    <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+</div>
+</footer>
+
+<script>
+let currentPlan = "";
+let pendingMember = null;  
+
+function joinGym() {
+    alert("Thank you for choosing FitZone Gym!");
+}
+
+function calculateBMI() {
+    let weight = Number(document.getElementById("weight").value);
+    let height = Number(document.getElementById("height").value);
+
+    if (weight <= 0 || height <= 0) {
+        alert("Please enter valid Weight and Height!");
+        return;
+    }
+
+    let bmi = weight / ((height / 100) * (height / 100));
+
+    let category = "";
+
+    if (bmi < 18.5) {
+        category = "Underweight";
+    } else if (bmi < 25) {
+        category = "Normal Weight";
+    } else if (bmi < 30) {
+        category = "Overweight";
+    } else {
+        category = "Obese";
+    }
+
+    document.getElementById("result").innerHTML =
+        "Your BMI: " + bmi.toFixed(2) + "<br>" + category;
+}
+
+
+function openJoinForm(plan) {
+
+    currentPlan = plan;
+
+    document.getElementById("join-form").style.display = "block";
+    document.getElementById("payment-options").style.display = "none";
+    document.getElementById("join-success").style.display = "none";
+
+    document.getElementById("selected-plan").innerText =
+        "Selected Plan: " + plan;
+
+    document.getElementById("membershipForm").reset();
+
+    document.getElementById("join-form").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+
+function registerMember(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("memberName").value.trim();
+    let email = document.getElementById("memberEmail").value.trim();
+    let phone = document.getElementById("memberPhone").value.trim();
+    let age = Number(document.getElementById("memberAge").value);
+
+    let joinDate = new Date();
+
+    let expiryDate = new Date();
+    expiryDate.setDate(expiryDate.getDate() + 30);
+
+    pendingMember = {
+        memberId: "FZ" + Date.now(),
+        name: name,
+        email: email,
+        phone: phone,
+        age: age,
+        plan: currentPlan,
+        joinedAt: joinDate.toLocaleDateString(),
+        expiryDate: expiryDate.toLocaleDateString(),
+        expiryTimestamp: expiryDate.getTime(),
+        status: "Active"
+    };
+
+    document.getElementById("join-form").style.display = "none";
+
+    document.getElementById("payment-options").style.display = "block";
+
+    document.getElementById("payment-plan").innerText =
+        "Selected Plan: " + currentPlan;
+
+    document.getElementById("payment-amount").innerText =
+        currentPlan === "Basic Plan" ? "₹999" : "₹1999";
+
+    document.getElementById("payment-options").scrollIntoView({
+        behavior: "smooth"
+    });
+
+    return false;
+}
+
+
+function upgradeToPremium() {
+
+    currentPlan = "Premium Plan";
+
+    let members = JSON.parse(
+        localStorage.getItem("fitZoneMembers") || "[]"
+    );
+
+    for (let i = members.length - 1; i >= 0; i--) {
+        if (members[i].email === currentMemberEmail) {
+            members[i].plan = "Premium Plan";
+            break;
+        }
+    }
+
+    localStorage.setItem(
+        "fitZoneMembers",
+        JSON.stringify(members)
+    );
+
+    document.getElementById("member-message").innerHTML +=
+        "<br>Your Plan is now Premium Plan!";
+
+    document.getElementById("upgrade-button").style.display = "none";
+}
+function viewMembers() {
+
+    let members = JSON.parse(
+        localStorage.getItem("fitZoneMembers") || "[]"
+    );
+
+    let list = document.getElementById("member-list");
+
+    list.innerHTML = "";
+    let searchTerm = document.getElementById("memberSearch").value.toLowerCase();
+
+members = members.filter(function(member) {
+
+    return (
+        String(member.name || "").toLowerCase().includes(searchTerm) ||
+        String(member.email || "").toLowerCase().includes(searchTerm) ||
+        String(member.memberId || "").toLowerCase().includes(searchTerm)
+    );
+
+});
+    document.getElementById("member-count").innerText =
+    "Total Members: " + members.length;
+
+    if (members.length === 0) {
+        list.textContent = "No Members Registered Yet!";
+        return;
+    }
+
+    members.forEach(function(member, index) {
+
+        let card = document.createElement("div");
+
+        card.className = "member-card";
+
+card.textContent =
+    "Member ID: " + (member.memberId || "Old Member") +
+    " | Name: " + member.name +
+    " | Email: " + member.email +
+    " | Phone: " + member.phone +
+    " | Age: " + member.age +
+    " | Plan: " + member.plan +
+    " | Joined: " + (member.joinedAt || "N/A") +
+    " | Expiry: " + (member.expiryDate || "N/A") +
+    " | Status: " + (member.status || "Active");
+
+let deleteButton = document.createElement("button");
+
+deleteButton.textContent = "Delete Member";
+
+deleteButton.onclick = function() {
+    deleteMember(member.memberId, member.email);
+};
+
+card.appendChild(deleteButton);
+let renewButton = document.createElement("button");
+
+renewButton.textContent = "Renew 30 Days";
+
+renewButton.onclick = function() {
+    renewMembership(member.memberId, member.email);
+};
+
+card.appendChild(renewButton);
+let editButton = document.createElement("button");
+
+editButton.textContent = "Edit Member";
+
+editButton.onclick = function() {
+    editMember(member.memberId, member.email);
+};
+
+card.appendChild(editButton);
+        list.appendChild(card);
+
+    });
+}
+
+function deleteMember(memberId, email) {
+
+    if (!confirm("Are you sure you want to delete this member?")) {
+        return;
+    }
+
+    let members = JSON.parse(
+        localStorage.getItem("fitZoneMembers") || "[]"
+    );
+
+    members = members.filter(function(member) {
+
+        if (memberId) {
+            return member.memberId !== memberId;
+        }
+
+        return member.email !== email;
+    });
+
+    localStorage.setItem(
+        "fitZoneMembers",
+        JSON.stringify(members)
+    );
+
+    viewMembers();
+
+    alert("Member deleted successfully!");
+}
+function editMember(memberId, email) {
+
+    let members = JSON.parse(
+        localStorage.getItem("fitZoneMembers") || "[]"
+    );
+
+    let index = members.findIndex(function(member) {
+        return memberId
+            ? member.memberId === memberId
+            : member.email === email;
+    });
+
+    if (index === -1) {
+        alert("Member not found!");
+        return;
+    }
+
+    let member = members[index];
+
+    let name = prompt("Enter New Name:", member.name);
+    if (name === null) return;
+
+    let newEmail = prompt("Enter New Email:", member.email);
+    if (newEmail === null) return;
+
+    let phone = prompt("Enter New Phone:", member.phone);
+    if (phone === null) return;
+
+    let age = prompt("Enter New Age:", member.age);
+    if (age === null) return;
+
+    if (!name.trim() || !newEmail.trim() || !phone.trim() || Number(age) < 16) {
+        alert("Please enter valid details!");
+        return;
+    }
+
+    members[index].name = name.trim();
+    members[index].email = newEmail.trim();
+    members[index].phone = phone.trim();
+    members[index].age = age;
+
+    localStorage.setItem(
+        "fitZoneMembers",
+        JSON.stringify(members)
+    );
+
+    viewMembers();
+
+    alert("Member Details Updated Successfully!");
+}
+function renewMembership(memberId, email) {
+
+    let members = JSON.parse(
+        localStorage.getItem("fitZoneMembers") || "[]"
+    );
+
+    let index = members.findIndex(function(member) {
+        return memberId
+            ? member.memberId === memberId
+            : member.email === email;
+    });
+
+    if (index === -1) {
+        alert("Member not found!");
+        return;
+    }
+
+    let member = members[index];
+
+    let currentExpiry = Number(member.expiryTimestamp) || Date.now();
+
+    let newExpiry = Math.max(currentExpiry, Date.now())
+        + (30 * 24 * 60 * 60 * 1000);
+
+    member.expiryTimestamp = newExpiry;
+    member.expiryDate = new Date(newExpiry).toLocaleDateString();
+    member.status = "Active";
+
+    localStorage.setItem(
+        "fitZoneMembers",
+        JSON.stringify(members)
+    );
+
+    viewMembers();
+
+    alert("Membership renewed for 30 days!");
+}
+function completeDemoPayment() {
+
+    if (!pendingMember) {
+        alert("Please register first!");
+        return;
+    }
+
+    finishMembership("Demo Payment");
+}
+
+function applyFreeCode() {
+
+    if (!pendingMember) {
+        alert("Please register first!");
+        return;
+    }
+
+    let code = document.getElementById("freeJoinCode").value.trim();
+
+    if (code.toUpperCase() === "FITZONEFREE2026") {
+        finishMembership("Free Code");
+    } else {
+        document.getElementById("code-message").innerText =
+            "Invalid Code! Please try again.";
+    }
+}
+
+function finishMembership(method) {
+
+    let members = JSON.parse(
+        localStorage.getItem("fitZoneMembers") || "[]"
+    );
+
+    let member = pendingMember;
+    member.accessMethod = method;
+
+    members.push(member);
+
+    localStorage.setItem(
+        "fitZoneMembers",
+        JSON.stringify(members)
+    );
+
+    document.getElementById("payment-options").style.display = "none";
+    document.getElementById("join-success").style.display = "block";
+
+    document.getElementById("member-message").innerText =
+        "Welcome " + member.name +
+        "\nPlan: " + member.plan +
+        "\nMembership ID: " + member.memberId +
+        "\nJoining Method: " + method +
+        "\nExpiry Date: " + member.expiryDate;
+
+    document.getElementById("member-guide").style.display = "block";
+    document.getElementById("upgrade-button").style.display = "none";
+
+    document.getElementById("join-success").scrollIntoView({
+        behavior: "smooth"
+    });
+
+    pendingMember = null;
+}
+</script>
+</body>
+</html>
